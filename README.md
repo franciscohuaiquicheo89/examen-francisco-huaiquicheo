@@ -44,5 +44,4 @@ src/
 │   ├── ListaProductos.js      # Ejercicio 1: Componente padre y carrito
 │   └── ProductoItem.js        # Ejercicio 1: Componente hijo
 ├── App.js                     # Enrutamiento principal
-├── firebaseConfig.js          # Configuración e inicialización de Firebase
-└── index.js                   # Punto de entrada e importación de Bootstrap
+├── firebaseConfig.js          # Configuración e inicialización de
