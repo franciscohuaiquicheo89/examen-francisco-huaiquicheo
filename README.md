@@ -36,12 +36,26 @@ Aplicación web desarrollada con **React** que integra servicios en la nube con 
 ---
 
 ## Estructura del Proyecto
-```text
-src/
-├── components/
-│   ├── AuthPanel.js           # Ejercicio 3: Autenticación con Firebase Auth
-│   ├── FormularioContacto.js  # Ejercicio 2 y 3: Formulario validado + Firestore + Storage
-│   ├── ListaProductos.js      # Ejercicio 1: Componente padre y carrito
-│   └── ProductoItem.js        # Ejercicio 1: Componente hijo
-├── App.js                     # Enrutamiento principal
-├── firebaseConfig.js          # Configuración e inicialización de
+* `src/components/AuthPanel.js` - Ejercicio 3: Autenticación con Firebase Auth
+* `src/components/FormularioContacto.js` - Ejercicio 2 y 3: Formulario validado + Firestore + Storage
+* `src/components/ListaProductos.js` - Ejercicio 1: Componente padre y carrito
+* `src/components/ProductoItem.js` - Ejercicio 1: Componente hijo
+* `src/App.js` - Enrutamiento principal
+* `src/firebaseConfig.js` - Configuración e inicialización de Firebase
+* `src/index.js` - Punto de entrada e importación de Bootstrap
+
+---
+
+## Instalación y Ejecución Local
+1. Clonar el repositorio: `git clone https://github.com/franciscohuaiquicheo89/examen-francisco-huaiquicheo.git`
+2. Entrar a la carpeta: `cd examen-francisco-huaiquicheo`
+3. Instalar dependencias: `npm install`
+4. Ejecutar en desarrollo: `npm start`
+5. Compilar para producción: `npm run build`
+
+---
+
+## Enlaces de Entrega
+* **Repositorio GitHub:** https://github.com/franciscohuaiquicheo89/examen-francisco-huaiquicheo
+* **Despliegue en Netlify:** https://wonderful-axolotl-1db67a.netlify.app/
+* **Video de Presentación:** *(Pegar enlace aquí cuando lo subas)*
