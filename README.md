@@ -1,70 +1,48 @@
-# Getting Started with Create React App
+# Examen - Programación de Componentes
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Estudiante:** Francisco Huaiquicheo  
+**Asignatura:** Programación de Componentes  
+**Institución:** Instituto Profesional IPLACEX  
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Descripción del Proyecto
+Aplicación web desarrollada con **React** que integra servicios en la nube con **Firebase**, estilos con **Bootstrap** y empaquetado móvil con **Apache Cordova**, cumpliendo con los tres ejercicios solicitados en el examen:
 
-### `npm start`
+* **Ejercicio 1 (Catálogo y Carrito de Compras):**
+  * Componente padre (`ListaProductos`) y componente hijo (`ProductoItem`).
+  * Listado dinámico de productos mediante `map()`.
+  * Comunicación padre-hijo (`props`) e hijo-padre (`callbacks`).
+  * Actualización del carrito de compras utilizando `state` y `this.setState({})`.
+* **Ejercicio 2 (Formulario y Base de Datos):**
+  * Formulario en React con validaciones configuradas mediante `simple-react-validator`.
+  * Conexión a Firebase y almacenamiento de registros en **Firestore Database**.
+* **Ejercicio 3 (Estilos, Cloud y Despliegue Móvil):**
+  * Interfaz y componentes estilizados con **Bootstrap**.
+  * Registro e inicio de sesión con **Firebase Authentication**.
+  * Subida de archivos/imágenes a **Firebase Storage**.
+  * Exportación del proyecto a **APK** firmado utilizando Android Studio, Gradle y Cordova.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tecnologías Utilizadas
+* React (`create-react-app`)
+* React Router DOM (`HashRouter`)
+* Bootstrap 5
+* Simple React Validator
+* Firebase (Authentication, Firestore Database y Storage)
+* Apache Cordova, Android Studio y Gradle
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Estructura del Proyecto
+```text
+src/
+├── components/
+│   ├── AuthPanel.js           # Ejercicio 3: Autenticación con Firebase Auth
+│   ├── FormularioContacto.js  # Ejercicio 2 y 3: Formulario validado + Firestore + Storage
+│   ├── ListaProductos.js      # Ejercicio 1: Componente padre y carrito
+│   └── ProductoItem.js        # Ejercicio 1: Componente hijo
+├── App.js                     # Enrutamiento principal
+├── firebaseConfig.js          # Configuración e inicialización de Firebase
+└── index.js                   # Punto de entrada e importación de Bootstrap
