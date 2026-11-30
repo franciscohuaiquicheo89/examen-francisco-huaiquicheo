@@ -58,4 +58,4 @@ Aplicación web desarrollada con **React** que integra servicios en la nube con 
 ## Enlaces de Entrega
 * **Repositorio GitHub:** https://github.com/franciscohuaiquicheo89/examen-francisco-huaiquicheo
 * **Despliegue en Netlify:** https://wonderful-axolotl-1db67a.netlify.app/
-* **Video de Presentación:** *(Pegar enlace aquí cuando lo subas)*
+* **Video de Presentación:** 
